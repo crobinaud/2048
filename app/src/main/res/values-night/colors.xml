@@ -1,0 +1,20 @@
+<resources>
+    <!-- Actionbar -->
+    <color name="colorActionBar">#2e2e2e</color>
+    <color name="colorOnActionBar">#f2f2f2</color>
+
+    <!-- Backgrounds -->
+    <color name="colorBackground">#121212</color>
+    <color name="colorOnBackground">#e0e0e0</color>
+
+    <color name="colorSurface">#1e1e1e</color>
+    <color name="colorOnSurface">#bdbdbd</color>
+
+    <!-- Primary -->
+    <color name="colorPrimary">#ffab00</color>
+    <color name="colorOnPrimary">#000000</color>
+
+    <!-- Secondary -->
+    <color name="colorSecondary">#37474f</color>
+    <color name="colorOnSecondary">#eceff1</color>
+</resources>

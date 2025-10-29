@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/colorBackground"
+    tools:context=".MainActivity">
+
+    <com.example.game2048.GameView
+        android:id="@+id/player1_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="86dp"
+        android:layout_marginTop="32dp"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <LinearLayout
+        android:id="@+id/player1_stats"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="80dp"
+        android:layout_marginTop="32dp"
+        android:baselineAligned="false"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@+id/player1_view">
+
+        <TextView
+            android:id="@+id/player1_score"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/rounded"
+            android:backgroundTint="@color/colorSecondary"
+            android:gravity="center"
+            android:paddingHorizontal="16dp"
+            android:textColor="@color/colorOnSurface"
+            android:textSize="12sp"
+            app:drawableStartCompat="@drawable/ic_score"
+            app:drawableTint="@color/colorOnSurface" />
+
+        <TextView
+            android:id="@+id/player1_moves"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/rounded"
+            android:backgroundTint="@color/colorSecondary"
+            android:gravity="center"
+            android:paddingHorizontal="16dp"
+            android:textColor="@color/colorOnSurface"
+            android:textSize="12sp"
+            app:drawableStartCompat="@drawable/ic_switch"
+            app:drawableTint="@color/colorOnSurface" />
+    </LinearLayout>
+
+
+    <com.example.game2048.GameView
+        android:id="@+id/player2_view"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginHorizontal="86dp"
+        android:layout_marginTop="48dp"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.335"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/player1_stats"
+        tools:ignore="VisualLintBounds" />
+
+    <LinearLayout
+        android:id="@+id/player2_stats"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="80dp"
+        android:layout_marginTop="32dp"
+        android:baselineAligned="false"
+        android:gravity="center"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@+id/player2_view"
+        tools:ignore="VisualLintBounds"
+        tools:layout_editor_absoluteX="32dp">
+
+        <TextView
+            android:id="@+id/player2_score"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/rounded"
+            android:backgroundTint="@color/colorSecondary"
+            android:gravity="center"
+            android:paddingHorizontal="16dp"
+            android:textColor="@color/colorOnSurface"
+            android:textSize="12sp"
+            app:drawableStartCompat="@drawable/ic_score"
+            app:drawableTint="@color/colorOnSurface" />
+
+        <TextView
+            android:id="@+id/player2_moves"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="8dp"
+            android:layout_weight="1"
+            android:background="@drawable/rounded"
+            android:backgroundTint="@color/colorSecondary"
+            android:gravity="center"
+            android:paddingHorizontal="16dp"
+            android:textColor="@color/colorOnSurface"
+            android:textSize="12sp"
+            app:drawableStartCompat="@drawable/ic_switch"
+            app:drawableTint="@color/colorOnSurface" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginBottom="32dp"
+        android:baselineAligned="false"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <TextView
+            android:id="@+id/timer"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_marginEnd="16dp"
+            android:layout_weight="1"
+            android:background="@drawable/rounded"
+            android:backgroundTint="@color/colorActionBar"
+            android:gravity="center"
+            android:paddingHorizontal="16dp"
+            android:textColor="@color/colorOnActionBar"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:visibility="visible"
+            app:drawableStartCompat="@drawable/ic_timer"
+            app:drawableTint="@color/colorOnActionBar" />
+
+        <ImageButton
+            android:id="@+id/btnRestart"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="@drawable/rounded"
+            android:backgroundTint="@color/colorPrimary"
+            android:contentDescription="@string/restart"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_restart" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
